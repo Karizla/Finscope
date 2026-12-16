@@ -116,6 +116,17 @@ These metrics summarize only the supplied labeled rows. They do not establish ge
 - **Boundary:** Scores from demo data or a small hand-labeled sample are not proof of broad real-world performance.
 - **Check results:** All 22 unit checks pass. A Streamlit page-runner check uploaded two temporary labeled examples, displayed separate sentiment and event metrics, and completed without app errors. Those temporary examples only checked interface wiring; they are not real-world evidence or a performance result.
 
+### Interface refresh: dashboard layout
+
+The overview now follows a dashboard layout with a sidebar for **Overview**, **News feed**, and **Methodology**; four summary cards; a sentiment distribution chart; and an event-type summary. The News feed keeps single-headline analysis, the results table, and optional reference-label evaluation. Search and sentiment/event filters narrow the displayed table. The Methodology section explains the rules and their limitations.
+
+- **Decision:** Use Streamlit's built-in theme settings and dashboard components for the light background, green accent, cards, chart, and sidebar. This keeps the interface local and avoids adding a styling library or custom web code.
+- **Decision:** Show counts calculated from the selected rows and avoid decorative time-trend lines because the demo headlines have no timeline.
+- **Boundary:** Dashboard counts describe predictions. They are not market signals, forecasts, or accuracy results.
+- **Concept:** A dashboard organizes summary measures and charts so a user can inspect a collection before opening individual results.
+- **Concept:** A filter narrows what is displayed based on a chosen condition. FinScope applies these controls to the results table only; evaluation continues to use all labeled rows to avoid changing scores just by filtering the view.
+- **Check results:** The Streamlit page runner confirmed that Overview, News feed, and Methodology render; all 22 unit checks pass. Page-runner checks verify app behavior, not final visual appearance in every browser or screen size.
+
 ## Technology plan
 
 The proposed first implementation uses Python for the analysis logic and Streamlit for a local browser-based interface. Streamlit is a Python library for building interactive data apps. We will keep dependencies small and explain them before setup.
@@ -157,6 +168,7 @@ The checks verify the demo and uploaded CSV formats, batch analysis, sentiment a
 ### Setup files
 
 - `app.py` is the application entry point: Streamlit starts here and displays the initial FinScope page.
+- `.streamlit/config.toml` sets FinScope's light dashboard palette, typography, and sidebar colors using Streamlit's built-in theme options.
 - `data/demo_headlines.csv` contains invented examples for trying the interface. Its `headline_id` identifies a row, `headline` contains its text, and `data_type` marks it as `demo_synthetic`. It contains no evaluation labels.
 - `data.py` reads the demo file and validates user-uploaded CSV files.
 - `analysis.py` applies both rule sets to a group of headlines and keeps reference labels separate from predictions.
