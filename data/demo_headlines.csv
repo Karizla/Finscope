@@ -1,6 +1,13 @@
 headline_id,headline,data_type
 D001,"Company reports record quarterly revenue as subscription demand rises",demo_synthetic
-D002,"Regulator opens review into proposed bank merger",demo_synthetic
-D003,"Manufacturer pauses production after equipment failure",demo_synthetic
-D004,"Technology firms announce a new cloud services partnership",demo_synthetic
+D002,"Regulator grants regulatory approval for proposed bank merger after strong investor demand",demo_synthetic
+D003,"Manufacturer adjusts production plans after equipment inspection",demo_synthetic
+D004,"Technology firms announce a new cloud services partnership and strong growth",demo_synthetic
 D005,"Central bank signals a possible interest rate increase",demo_synthetic
+D006,"Company beats quarterly earnings expectations and raises guidance",demo_synthetic
+D007,"Retailer reports rising profit and record earnings",demo_synthetic
+D008,"Company cuts dividend after quarterly loss widens",demo_synthetic
+D009,"Regulator fined lender after compliance failure",demo_synthetic
+D010,"Shareholders file fraud lawsuit over accounting disclosures",demo_synthetic
+D011,"Factory shutdown follows shipment delay and equipment failure",demo_synthetic
+D012,"Inflation slows as central bank holds interest rates steady",demo_synthetic

@@ -118,7 +118,7 @@ These metrics summarize only the supplied labeled rows. They do not establish ge
 
 ### Interface refresh: dashboard layout
 
-The overview now follows a dashboard layout with a sidebar for **Overview**, **News feed**, and **Methodology**; four summary cards; a sentiment distribution chart; and an event-type summary. The News feed keeps single-headline analysis, the results table, and optional reference-label evaluation. Search and sentiment/event filters narrow the displayed table. The Methodology section explains the rules and their limitations.
+The overview now follows a dashboard layout with a sidebar for **Overview**, **News feed**, and **Methodology**; four summary cards; a sentiment distribution chart; and an event-type summary. The 12 invented demo headlines are arranged to show different sentiment and event counts, making the charts easier to explore. Those counts are interface examples, not real-world findings. The News feed keeps single-headline analysis, the results table, and optional reference-label evaluation. Search and sentiment/event filters narrow the displayed table. The Methodology section explains the rules and their limitations.
 
 - **Decision:** Use Streamlit's built-in theme settings and dashboard components for the light background, green accent, cards, chart, and sidebar. This keeps the interface local and avoids adding a styling library or custom web code.
 - **Decision:** Show counts calculated from the selected rows and avoid decorative time-trend lines because the demo headlines have no timeline.
